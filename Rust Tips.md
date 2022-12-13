@@ -4,6 +4,7 @@
 
 # Essential Tools
 - Bacon
+- Hurl
 - 
 
 # Essential Packages
