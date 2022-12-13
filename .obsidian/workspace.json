@@ -1,0 +1,136 @@
+{
+  "main": {
+    "id": "86a94b3d8aae58f0",
+    "type": "split",
+    "children": [
+      {
+        "id": "73fe5e5909c56df4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b978ced627a2dccf",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Home.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "cdd4d171b1472218",
+    "type": "split",
+    "children": [
+      {
+        "id": "041c579fd422ce0d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ae0b41c5f7456a4a",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "ab30caa4fcce9039",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "1fd211ebb3181490",
+    "type": "split",
+    "children": [
+      {
+        "id": "0dd2d7dfa78735e3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "486ce4f53e6305cb",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Home.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "039f8da70c0ea73f",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Home.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "52aa9d264b965a0a",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "258e1405030e317e",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Home.md"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "active": "b978ced627a2dccf",
+  "lastOpenFiles": [
+    "Rust Tips.md",
+    "Home.md"
+  ]
+}
