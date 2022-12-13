@@ -2,8 +2,7 @@ Welcome to the noboilerplate wiki!
 
 Here I keep notes relating to my channel, currently mostly Rust tools, packages, and tips. 
 
-# Contents
-- [[Rust Tips]]
+See sidebar for file listing and search.
 
 This wiki can be cloned with
 
